@@ -1,4 +1,4 @@
-Welcome to the bash wiki!
+Welcome to the bash wiki aka random notes!
 
 A list of the most useful Linux commands that I need to remember:
 •Tracert
@@ -15,7 +15,7 @@ A list of the most useful Linux commands that I need to remember:
 
 
 
-#alias is hidden in .zschrc 
+#alias is hidden in .zschrc or ./bashrc
 
 How to access Go Repositories: 
 export GOROOT=/urs/lib/go
