@@ -16,3 +16,8 @@ A list of the most useful Linux commands that I need to remember:
 
 
 #alias is hidden in .zschrc 
+
+How to access Go Repositories: 
+export GOROOT=/urs/lib/go
+export GOPATH=$HOME/goo
+export PATH=$GOPATH/bin:$GOROOT/bin:$PATH 
